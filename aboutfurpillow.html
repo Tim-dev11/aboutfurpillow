@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width: 768px) {
+            .mainbox{
+                height: 1730px !important;
+            }
+            .inbox1{
+                width: 95% !important;
+                height: 500px !important;
+                background-size: cover !important;
+                background-position: center !important;
+            }
+            .inbox2{
+                width: 95% !important;
+                height: 1000px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+            .inbox2 h2{
+                font-size: 44px !important;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .mainbox{
+                height: 1350px !important;
+            }
+            .inbox2{
+                height: 1300px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+        }
+        button{
+            background: rgb(101, 69, 10);
+            color: white;
+            border: 2px solid white;
+            cursor: pointer;
+            margin-top: 40px;
+            height: 40px;
+            width: 20%;
+            font-size: 18px;
+        }
+        .mainbox{
+            width: 100%;
+            height: 1070px;
+            background-color: rgb(10, 17, 40);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-top: 30px;
+            gap: 40px;
+        }
+        .inbox1{
+            width: 43%;
+            height: 630px;
+            background-color: white;
+            background-image: url(images/throwpillow.jpeg);
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+        }
+        .inbox2{
+            width: 45%;
+            height: 1040px;
+            background-color: transparent;
+            font-size: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: rgb(194, 192, 192);
+        }
+        .inbox2 p, h1, h2, h3{
+            margin: 0px;
+            padding: 0px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div id="navbar"></div>
+    <div class="mainbox">
+        <div class="inbox1"></div>
+        <div class="inbox2">
+            <p style="font-size: 20px;"><i>6 × 6</i></p><br>
+            <h2 style="font-size: 57px; color: burlywood;"><b>Textured Fur Throw Pillow</b></h2><br>
+            <h2 style="font-size: 35px; color: burlywood;"><b>₦ 6,000</b></h2><br><br>
+            <p style="line-height: 20px;">Elevate your living space with the irresistible charm of our Ultra-Soft Fur Throw Pillows—where timeless elegance meets everyday comfort. Designed to make a bold statement while providing unmatched coziness, these plush pillows instantly transform any room into a warm, inviting sanctuary.</p><br>
+            <p style="line-height: 20px;">Crafted with premium-quality faux fur, every pillow offers an incredibly soft, velvety texture that feels as luxurious as it looks. The rich, fluffy fibers create a full and sumptuous appearance, adding depth, warmth, and sophistication to your sofa, bed, accent chair, or reading nook. One gentle touch is all it takes to experience the cloud-like softness that makes these pillows impossible to put down.</p><br>
+            <p style="line-height: 20px;">The beautiful neutral grey tone is effortlessly stylish, blending seamlessly with modern, minimalist, Scandinavian, contemporary, and classic interiors. Whether you're refreshing your living room décor or adding a touch of elegance to your bedroom, these fur throw pillows complement virtually any color palette while becoming an eye-catching centerpiece.</p><br>
+            <p style="line-height: 20px;">Beyond their stunning appearance lies exceptional comfort. Filled to perfection, these pillows provide just the right amount of support while remaining irresistibly plush. They're perfect for relaxing after a long day, curling up with a good book, enjoying movie nights, or simply adding extra comfort to your favorite seat.</p><br>
+            <p style="line-height: 20px;">Every detail has been thoughtfully designed to ensure durability and long-lasting beauty. The dense faux fur resists shedding and flattening, maintaining its fluffy, luxurious look through everyday use. They're easy to care for, making them ideal for busy homes that don't want to compromise on style.</p><br>
+            <p style="line-height: 20px;">Whether you're decorating a new home, upgrading your space, staging a luxury apartment, or searching for the perfect housewarming gift, these throw pillows are a simple yet powerful way to create an atmosphere of elegance and comfort.</p><br>
+            <a href=https://wa.me/2348035790668?text=Hi%20I%20want%20to%20order%20the%203x6%20Fur%20Throw%20Pillow>
+              <button style="width: 20%; border-radius: 30px;" ><b>Order Now</b></button>
+            </a>
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+        fetch("test2.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("navbar").innerHTML = data;
+
+    // Navbar functionality
+    const navbar2 = document.getElementById("navbar2");
+    const menuToggle = document.getElementById("menu-toggle");
+
+    if (menuToggle && navbar2) {
+      menuToggle.addEventListener("click", () => {
+        navbar2.classList.toggle("open");
+      });
+    }
+
+    document.querySelectorAll(".dropdown > a").forEach(link => {
+      link.addEventListener("click", e => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          e.stopPropagation();
+          link.parentElement.classList.toggle("open");
+        }
+      });
+    });
+  });
+    </script>
+</body>
+</html>
